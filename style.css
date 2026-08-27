@@ -1,0 +1,56 @@
+.navbar-container{
+    display: flex;
+    flex-direction:row;
+    justify-content:space-between;
+    padding: 10px 50px;
+}
+button{
+    cursor:pointer;
+}
+.navbar-items{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    width:30%;
+    list-style-type:none;
+}
+.home-container{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    padding:70px;
+}
+.home-text-container{
+    width:40%;
+}
+.home-text-container h1{
+    font-size: 80px;
+}
+.home-image-container{
+    width:40%;
+}
+.shop-now-btn{
+    background-color: red;
+    color:white;
+    border:none;
+    padding:5px;
+
+}
+.category-btn{
+    background-color: white;
+    color:black;
+    border:1px solid black;
+    padding:5px;
+
+}
+.navbar-btn{
+    background: #FFFFFF;
+
+}
+.home-container-btn{
+   display:flex;
+   justify-content:space-between;
+   width: 30%;
+
+}
+
